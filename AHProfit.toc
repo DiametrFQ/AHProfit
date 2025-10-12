@@ -1,0 +1,6 @@
+## Interface: <твой текущий Interface ID>
+## Title: AHProfitTest
+## Author: ты
+## Version: 1.0
+
+AHProfit.lua
